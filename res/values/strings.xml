@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Flyme 弹幕扩展</string>
+    <string name="module_desc">让 Flyme 游戏模式的原生弹幕支持自定义应用（默认企业微信）。可配置应用白名单、记录并导出诊断日志。作用域：com.flyme.systemuitools。</string>
+</resources>
